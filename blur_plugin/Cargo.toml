@@ -1,0 +1,11 @@
+[package]
+name = "blur_plugin"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "blur"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+plugin_interface.workspace = true

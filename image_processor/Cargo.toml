@@ -1,0 +1,10 @@
+[package]
+name = "image_processor"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clap.workspace = true
+image.workspace = true
+libloading.workspace = true
+plugin_interface.workspace = true

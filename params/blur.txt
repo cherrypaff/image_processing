@@ -1,0 +1,2 @@
+radius=20
+iterations=5
